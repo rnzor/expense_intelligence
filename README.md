@@ -3,7 +3,8 @@
 A production-grade web application for ingesting and analyzing Mega Image receipt data.
 
 ## Features
-- **AI Financial Analyst**: Automated Romanian-language summaries using **Gemini 2.0 Flash** (`google-genai`) with actionable savings insights.
+- **AI Financial Analyst**: Automated Romanian-language summaries using **Gemini 2.5 Flash** (Free API) with actionable savings insights.
+- **Curated Data**: Real-world receipt data sourced from **Mega Image** and meticulously curated by **NotebookLM** for high-precision analytical testing.
 - **Premium Dashboards**: Interactive charts (Recharts), glassy cards, and smooth Framer Motion animations.
 - **Robust Ingestion**: Detects and repairs common CSV corruption (concatenated lines, outer-quoted rows, unquoted commas in fields).
 - **Upload Management**: Complete history view with the ability to monitor total spending per ingest and delete specific batches.
